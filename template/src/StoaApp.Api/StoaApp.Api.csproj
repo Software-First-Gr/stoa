@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <!-- The HTTP edge: maps requests to commands and queries, and results to status codes. No business rules here. -->
+  <ItemGroup>
+    <ProjectReference Include="..\StoaApp.Infrastructure\StoaApp.Infrastructure.csproj" />
+    <ProjectReference Include="..\StoaApp.ServiceDefaults\StoaApp.ServiceDefaults.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" />
+  </ItemGroup>
+</Project>

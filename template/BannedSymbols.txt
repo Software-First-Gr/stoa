@@ -1,0 +1,7 @@
+P:System.DateTime.Now;Use TimeProvider (injected), so tests can control time
+P:System.DateTime.UtcNow;Use TimeProvider (injected), so tests can control time
+P:System.DateTime.Today;Use TimeProvider (injected), so tests can control time
+P:System.DateTimeOffset.Now;Use TimeProvider (injected), so tests can control time
+P:System.DateTimeOffset.UtcNow;Use TimeProvider (injected), so tests can control time
+M:System.Threading.Tasks.Task.Wait;Await it: blocking on async code deadlocks under load
+P:System.Threading.Tasks.Task`1.Result;Await it: blocking on async code deadlocks under load

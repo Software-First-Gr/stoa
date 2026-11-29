@@ -1,0 +1,11 @@
+bin/
+obj/
+TestResults/
+.noqa/
+.vs/
+.idea/
+*.user
+*.DotSettings.user
+.DS_Store
+artifacts/
+*.nupkg

@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Packs template/ into the NuGet template package: dotnet pack, then dotnet new install. -->
+  <PropertyGroup>
+    <PackageType>Template</PackageType>
+    <PackageId>SoftwareFirst.Stoa.Templates</PackageId>
+    <Version>0.1.0</Version>
+    <Title>Stoa: a layered .NET API template</Title>
+    <Authors>Software First</Authors>
+    <Company>Software First</Company>
+    <Description>dotnet new stoa: Domain, Application, Infrastructure and Api projects, Aspire with PostgreSQL, Switchboard, FluentValidation, Mapster and EF Core, with unit, architecture and end-to-end tests and an access matrix that checks every role against every endpoint.</Description>
+    <PackageTags>dotnet-new;templates;aspire;clean-architecture;ddd;efcore;postgresql;switchboard;minimal-api</PackageTags>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageProjectUrl>https://github.com/Software-First-Gr/stoa</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/Software-First-Gr/stoa</RepositoryUrl>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageIcon>icon.png</PackageIcon>
+    <TargetFramework>netstandard2.0</TargetFramework>
+    <IncludeContentInPack>true</IncludeContentInPack>
+    <IncludeBuildOutput>false</IncludeBuildOutput>
+    <ContentTargetFolders>content</ContentTargetFolders>
+    <NoDefaultExcludes>true</NoDefaultExcludes>
+    <EnableDefaultItems>false</EnableDefaultItems>
+    <NoWarn>$(NoWarn);NU5128;NU5110;NU5111</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <Content Include="template/**/*" Exclude="template/**/bin/**;template/**/obj/**;template/**/.noqa/**;template/**/TestResults/**;template/**/*.user;template/**/.DS_Store;template/Directory.Build.targets" />
+    <None Include="README.md" Pack="true" PackagePath="/" />
+    <None Include=".claude-plugin/icon.png" Pack="true" PackagePath="/" />
+  </ItemGroup>
+</Project>

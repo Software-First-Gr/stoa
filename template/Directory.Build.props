@@ -1,0 +1,27 @@
+<Project>
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <!-- A warning nobody fixes today is a bug somebody ships tomorrow. -->
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <EnforceCodeStyleInBuild>true</EnforceCodeStyleInBuild>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <!-- CS1591: not every public member needs a comment; the ones that explain a "why" do. -->
+    <NoWarn>$(NoWarn);CS1591</NoWarn>
+  </PropertyGroup>
+
+  <!--#if (templateSourceOnly) -->
+  <!-- Only in the stoa repository itself: compiles the sample, which `dotnet new stoa` resolves at generation time. -->
+  <PropertyGroup Condition="'$(StoaSample)' != 'false'">
+    <DefineConstants>$(DefineConstants);sample</DefineConstants>
+  </PropertyGroup>
+  <!--#endif -->
+
+  <!-- Bans the APIs that make code untestable or wrong in production (see BannedSymbols.txt). -->
+  <ItemGroup Condition="'$(IsTestProject)' != 'true'">
+    <PackageReference Include="Microsoft.CodeAnalysis.BannedApiAnalyzers" PrivateAssets="all" />
+    <AdditionalFiles Include="$(MSBuildThisFileDirectory)BannedSymbols.txt" />
+  </ItemGroup>
+</Project>

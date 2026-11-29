@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- The business rules. References Common only: no EF, no HTTP, no packages. -->
+  <ItemGroup>
+    <ProjectReference Include="..\StoaApp.Common\StoaApp.Common.csproj" />
+  </ItemGroup>
+</Project>

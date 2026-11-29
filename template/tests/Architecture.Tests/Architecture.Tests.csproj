@@ -1,0 +1,5 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\StoaApp.Api\StoaApp.Api.csproj" />
+  </ItemGroup>
+</Project>

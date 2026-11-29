@@ -1,0 +1,10 @@
+<Project>
+  <!--
+    Only in the stoa repository (the template leaves this file out).
+    StoaSample=false builds the solution the way the template generates it without the sample.
+    It lives in a .targets file because the SDK adds its default Compile items after the .props files.
+  -->
+  <ItemGroup Condition="'$(StoaSample)' == 'false'">
+    <Compile Remove="**/SlotAggregate/**;**/Features/Slots/**;**/Features/Reservations/**;**/Endpoints/SlotEndpoints.cs;**/Endpoints/ReservationEndpoints.cs;**/EnReservationStatus.cs;**/Migrations/*_Reservations*.cs;**/Sample/**" />
+  </ItemGroup>
+</Project>

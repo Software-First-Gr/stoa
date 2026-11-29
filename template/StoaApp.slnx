@@ -1,0 +1,17 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/StoaApp.Common/StoaApp.Common.csproj" />
+    <Project Path="src/StoaApp.Domain/StoaApp.Domain.csproj" />
+    <Project Path="src/StoaApp.Application/StoaApp.Application.csproj" />
+    <Project Path="src/StoaApp.Infrastructure/StoaApp.Infrastructure.csproj" />
+    <Project Path="src/StoaApp.Api/StoaApp.Api.csproj" />
+    <Project Path="src/StoaApp.ServiceDefaults/StoaApp.ServiceDefaults.csproj" />
+    <Project Path="src/StoaApp.AppHost/StoaApp.AppHost.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Domain.UnitTests/Domain.UnitTests.csproj" />
+    <Project Path="tests/Application.UnitTests/Application.UnitTests.csproj" />
+    <Project Path="tests/Architecture.Tests/Architecture.Tests.csproj" />
+    <Project Path="tests/Api.FunctionalTests/Api.FunctionalTests.csproj" />
+  </Folder>
+</Solution>

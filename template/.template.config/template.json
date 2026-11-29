@@ -1,0 +1,66 @@
+{
+  "$schema": "http://json.schemastore.org/template",
+  "author": "Software First (softwarefirst.gr)",
+  "classifications": [
+    "Web",
+    "API",
+    "Solution",
+    "Aspire",
+    "Clean Architecture"
+  ],
+  "identity": "SoftwareFirst.Stoa.Solution",
+  "name": "Stoa: layered .NET API with Aspire, tests and an access matrix",
+  "description": "Domain, Application, Infrastructure and Api projects, Aspire with PostgreSQL, Switchboard, FluentValidation, Mapster, EF Core, and tests at every layer, wired to the no-qa-team runner.",
+  "shortName": "stoa",
+  "sourceName": "StoaApp",
+  "preferNameDirectory": true,
+  "tags": {
+    "language": "C#",
+    "type": "solution"
+  },
+  "symbols": {
+    "sample": {
+      "type": "parameter",
+      "datatype": "bool",
+      "defaultValue": "true",
+      "description": "Include the Reservations sample (slots, bookings, cancellations) that shows where each piece of code goes. Use --sample false for an empty solution."
+    },
+    "templateSourceOnly": {
+      "type": "computed",
+      "value": "false"
+    }
+  },
+  "sources": [
+    {
+      "exclude": [
+        ".template.config/**",
+        "**/[Bb]in/**",
+        "**/[Oo]bj/**",
+        "**/.noqa/**",
+        "**/TestResults/**",
+        "**/*.user",
+        "**/.DS_Store",
+        "Directory.Build.targets"
+      ],
+      "modifiers": [
+        {
+          "condition": "(!sample)",
+          "exclude": [
+            "**/SlotAggregate/**",
+            "**/Features/Slots/**",
+            "**/Features/Reservations/**",
+            "**/Endpoints/SlotEndpoints.cs",
+            "**/Endpoints/ReservationEndpoints.cs",
+            "**/EnReservationStatus.cs",
+            "**/Configurations/SlotConfiguration.cs",
+            "**/Migrations/*_Reservations*.cs",
+            "**/Sample/**"
+          ]
+        }
+      ]
+    }
+  ],
+  "guids": [
+    "0b6f3d9e-5f2a-4c1e-9a7d-3e8b2c4f6a10"
+  ]
+}

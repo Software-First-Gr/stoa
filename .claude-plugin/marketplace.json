@@ -1,0 +1,15 @@
+{
+  "name": "software-first-stoa",
+  "description": "stoa, the .NET API template from Software First (softwarefirst.gr).",
+  "owner": {
+    "name": "Software First",
+    "url": "https://softwarefirst.gr"
+  },
+  "plugins": [
+    {
+      "name": "stoa",
+      "source": "./",
+      "description": "Start a layered .NET API with dotnet new stoa, and add features the house way."
+    }
+  ]
+}

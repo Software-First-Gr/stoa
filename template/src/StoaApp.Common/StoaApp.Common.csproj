@@ -1,0 +1,3 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Shared vocabulary (results, enums) with no dependencies, so every layer can use it. -->
+</Project>

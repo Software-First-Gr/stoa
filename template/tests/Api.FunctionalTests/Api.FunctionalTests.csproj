@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- The API end to end: real HTTP, real sign-in, real PostgreSQL in Docker (Testcontainers). -->
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\StoaApp.Api\StoaApp.Api.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Mvc.Testing" />
+    <PackageReference Include="Testcontainers.PostgreSql" />
+  </ItemGroup>
+</Project>

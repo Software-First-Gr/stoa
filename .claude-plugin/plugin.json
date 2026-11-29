@@ -1,0 +1,13 @@
+{
+  "name": "stoa",
+  "version": "0.1.0",
+  "description": "Start a layered .NET API with dotnet new stoa, and add features the house way: aggregate, command, validator, endpoint, tests and access-matrix entry.",
+  "author": {
+    "name": "Software First",
+    "url": "https://softwarefirst.gr"
+  },
+  "homepage": "https://github.com/Software-First-Gr/stoa",
+  "repository": "https://github.com/Software-First-Gr/stoa",
+  "license": "MIT",
+  "keywords": ["dotnet", "aspire", "clean-architecture", "ddd", "efcore", "template", "minimal-api"]
+}
