@@ -20,6 +20,8 @@ curl -s -X POST http://localhost:5280/api/auth/token -H 'Content-Type: applicati
 
 The OpenAPI document is at `/openapi/v1.json` in Development.
 
+**"DNX could not restore or run aspire.cli"?** Aspire starts the AppHost through `dnx`, which needs .NET 10 or later. If you have an older .NET install too (for example in `/usr/local/share/dotnet`), the `dnx` found first on your `PATH` may belong to it. Put the .NET 11 install first on your `PATH`, or install the Aspire CLI and use `aspire run` instead.
+
 ## Test it
 
 ```bash
