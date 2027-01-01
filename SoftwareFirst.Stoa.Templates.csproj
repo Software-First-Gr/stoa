@@ -3,7 +3,7 @@
   <PropertyGroup>
     <PackageType>Template</PackageType>
     <PackageId>SoftwareFirst.Stoa.Templates</PackageId>
-    <Version>0.1.0</Version>
+    <Version>0.1.1</Version>
     <Title>Stoa: a layered .NET API template</Title>
     <Authors>Software First</Authors>
     <Company>Software First</Company>
